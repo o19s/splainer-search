@@ -263,6 +263,16 @@ describe('utilsSvc', () => {
         'http://localhost:8983/solr/c/select',
       );
     });
+
+    it('leaves URLs with another scheme:// unchanged', () => {
+      var utilsSvc = createUtilsSvc();
+      expect(utilsSvc.ensureUrlHasProtocol('postgresql://h:5432/db')).toBe(
+        'postgresql://h:5432/db',
+      );
+      expect(utilsSvc.ensureUrlHasProtocol('HTTPS://host/solr/c/select')).toBe(
+        'HTTPS://host/solr/c/select',
+      );
+    });
   });
 
   describe('emptyExplain', () => {
