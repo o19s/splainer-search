@@ -1,5 +1,5 @@
 /**
- * Mock explain data for tests — converted from Karma globals to ESM exports.
+ * Mock explain data for tests.
  */
 
 export var mockExplain = {

@@ -6,7 +6,7 @@ import { deepMerge } from './helpers/utilsSvcStub.js';
 describe('solrSearcherPreprocessorSvc', () => {
   var solrSearcherPreprocessorSvc;
 
-  // Use a fresh copy of defaultSolrConfig for each test (matches Karma $provide override)
+  // Use a fresh copy of defaultSolrConfig for each test
   var freshDefaultConfig = {
     sanitize: true,
     highlight: true,

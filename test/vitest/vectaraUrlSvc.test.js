@@ -2,7 +2,7 @@ import { describe, it, expect, vi, afterEach } from 'vitest';
 import { vectaraUrlSvcConstructor } from '../../services/vectaraUrlSvc.js';
 import { tryParseObject } from '../../services/customHeadersJson.js';
 
-// Angular DI injects customHeadersJson as { tryParseObject }, not the bare function
+// vectaraUrlSvc expects customHeadersJson as { tryParseObject }, not the bare function
 var customHeadersJson = { tryParseObject: tryParseObject };
 
 function createVectaraUrlSvc() {

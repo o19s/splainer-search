@@ -8,7 +8,7 @@
  * These were originally thin shims over Angular's `forEach`, `copy`, and `merge`.
  * They now use native JS — no Angular dependency required.
  *
- * @see MIGRATION_CHANGES.md (Angular removal / shim migration)
+ * @see https://github.com/o19s/splainer-search/blob/v3.0.0/MIGRATION_CHANGES.md (Angular removal / shim migration)
  */
 export function utilsSvcFactory() {
   /**

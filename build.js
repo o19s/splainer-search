@@ -1,5 +1,5 @@
 /**
- * Build script — replaces Grunt concat.
+ * Build script — bundles the ESM sources into IIFE builds with esbuild.
  *
  * Produces (under **dist/**):
  * - **dist/splainer-search.js** — IIFE from `index.js` (`globalThis.SplainerSearch`): constructors

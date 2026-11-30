@@ -19,7 +19,7 @@ node_modules
 
 bower_components
 
-# karma's coverage reporting
+# Vitest coverage reporting
 coverage
 
 # Stryker mutation testing (instrumented copies and temp output)

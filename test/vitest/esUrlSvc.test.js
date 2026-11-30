@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import URI from 'urijs';
 import { getEsUrlSvc } from './helpers/serviceFactory.js';
 
-// esUrlSvc uses URI as a global (loaded via script tag in Karma)
+// Mirror the IIFE build, where URI is a page global (see shims/urijs-global.js)
 globalThis.URI = URI;
 
 describe('esUrlSvc', () => {

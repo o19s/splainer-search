@@ -1,9 +1,9 @@
 /**
- * Manual dependency wiring for Vitest tests — replaces Angular DI.
+ * Manual dependency wiring for Vitest tests.
  *
  * Delegates to the same graph as {@link ../../../../wired/wiring.js#createWiredServices}
  * (and the public `splainer-search/wired.js` entry). Each getter returns the same
- * object shape Angular would inject, cached per HTTP client instance.
+ * wired service object, cached per HTTP client instance.
  */
 'use strict';
 

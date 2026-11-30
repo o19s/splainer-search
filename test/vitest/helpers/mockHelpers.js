@@ -1,5 +1,5 @@
 /**
- * ESM versions of test/mock/mockHelpers.js (Karma globals).
+ * Shared test helpers for Vitest specs.
  */
 
 export function parseUrlParams(queryString) {

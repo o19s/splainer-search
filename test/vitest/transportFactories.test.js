@@ -7,7 +7,7 @@ import { HttpJsonpTransportFactory } from '../../factories/httpJsonpTransportFac
 
 /**
  * Vitest tests for the three HTTP transport factories, exercised with
- * createFetchClient (no Angular DI).
+ * createFetchClient.
  */
 
 function mockFetch(status, body) {
