@@ -44,20 +44,15 @@ We use [`np`](https://github.com/sindresorhus/np) to publish splainer-search to 
 `CHANGELOG.md` with your new version and the date, but you don't need to touch `package.json`,
 the `np` script bumps that file!   Check that file in.
 
-2. Create a granular access token on npmjs.com with at least these permissions: Publish (for the package scope you need) and Read (for install during the publish flow). Set it to “automation” type if offered; that avoids 2FA prompts.  
-  - Add it to npm config via `npm config set //registry.npmjs.org/:_authToken=YOUR_TOKEN`
-  - Test it via `npm whoami`
-
-
-
-3. Now install the 'np' script if you don't have it, and run it to create the release:
+2. Run the following commands
 
 ```
-npm install --global np
-np --no-2fa
+npm login
+npm version <YOUR NEW VERSION>
+npm publish
 ```
 
-4. This will also pop open a browser window on GitHub to create a new release for the project.
+4. Create a new Release in Github.  You should see a `v<YOUR NEW VERSION>` tag.
 Use the "Generate Release Notes" button on GitHub to make the template, and then paste the contents of `CHANGELOG.md` into the _What's Changed_ section.
 
 **IIFE bundles in the tarball:** `dist/splainer-search.js` / `dist/splainer-search-wired.js` and their **`.map`** files are **not** committed to git but **are** listed in `package.json` `"files"` for the npm pack. **`prepublishOnly`** runs `npm run build` automatically on `npm publish` (and `npm pack`), so the tarball includes them unless scripts are disabled (e.g. `npm publish --ignore-scripts`). Run **`npm run pack:check`** before a release to confirm the dry-run pack lists those files. Run `npm run build` locally anytime to verify the bundles; CI also runs the build after `test:ci` (see [.circleci/config.yml](.circleci/config.yml)).
