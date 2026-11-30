@@ -17,9 +17,6 @@ module.exports = {
     ecmaVersion: 'latest',
     sourceType: 'module',
   },
-  globals: {
-    Promise: 'readonly',
-  },
   rules: {
     'no-unused-vars': [
       'error',
@@ -47,12 +44,6 @@ module.exports = {
       files: ['vitest.config.js'],
       env: {
         node: true,
-      },
-    },
-    {
-      files: ['test/vitest/**/*.js'],
-      env: {
-        es2023: true,
       },
     },
     {

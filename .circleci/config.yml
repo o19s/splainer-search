@@ -1,7 +1,4 @@
-# Javascript Node CircleCI 2.0 configuration file
-#
-# Check {{ '/2.0/language-javascript/' | docs_url }} for more details
-#
+# CircleCI configuration: format check, lint, tests, and build.
 version: 2
 
 defaults: &defaults
@@ -37,13 +34,9 @@ jobs:
           name: Run build
           command: npm run build
 
-      - persist_to_workspace:
-          root: ~/repo
-          paths: .
-
 workflows:
   version: 2
-  test-build-deploy:
+  test-build:
     jobs:
       - test-build:
           filters:
