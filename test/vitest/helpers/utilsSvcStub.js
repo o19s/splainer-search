@@ -65,7 +65,7 @@ export function mergeSearcherConfig(searcher, defaultConfig) {
   }
 }
 
-var HAS_HTTP_OR_HTTPS_PROTOCOL = /^https{0,1}:/;
+var HAS_HTTP_OR_HTTPS_PROTOCOL = /^(https{0,1}:|[a-z][a-z0-9+.-]*:\/\/)/i;
 
 export function ensureUrlHasProtocol(url) {
   if (!HAS_HTTP_OR_HTTPS_PROTOCOL.test(url)) {

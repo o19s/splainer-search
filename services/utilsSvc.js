@@ -129,10 +129,11 @@ export function utilsSvcFactory() {
     }
   }
 
-  var HAS_HTTP_OR_HTTPS_PROTOCOL = /^https{0,1}:/;
+  var HAS_HTTP_OR_HTTPS_PROTOCOL = /^(https{0,1}:|[a-z][a-z0-9+.-]*:\/\/)/i;
 
   /**
-   * Prefixes `http://` when the string has no `http:` or `https:` scheme.
+   * Prefixes `http://` when the string has no `http:`/`https:` scheme and no
+   * other `scheme://` (RFC 3986 scheme syntax, e.g. `postgresql://`).
    * Used before parsing scheme-less URLs (Solr/ES host-only input).
    *
    * @param {string} url
